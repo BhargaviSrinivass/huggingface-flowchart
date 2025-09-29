@@ -1,0 +1,19 @@
+{
+  "name": "mermaid-ai-generator-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install-all": "npm install --workspaces",
+    "dev": "concurrently \"npm run dev --workspace=frontend\" \"npm start --workspace=backend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.9.0"
+  }
+}
